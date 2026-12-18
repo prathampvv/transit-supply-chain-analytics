@@ -1,0 +1,11 @@
+const fs=require('fs'),assert=require('assert');
+const elements={};
+global.Option=class {};
+global.document={getElementById:id=>elements[id]??={add(){},value:({days:10,stock:4,backup:40})[id]||''}};
+eval(fs.readFileSync('output/dashboard.html','utf8').split('<script>')[1].split('</script>')[0]);
+assert(elements.cards.innerHTML.includes('18,531'));
+elements.origin.value='SP';elements.period.value='2018-06';document.oninput();
+assert(!elements.cards.innerHTML.includes('18,531'));
+assert(elements.routes.innerHTML.includes('SP →'));
+elements.backup.value=100;document.oninput();
+assert(elements.impact.innerHTML.includes('R$ 0'));

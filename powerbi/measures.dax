@@ -1,0 +1,17 @@
+// Create each separately using New measure
+Orders Count = COUNTROWS(Orders)
+Late Orders = SUM(Orders[late])
+Late Rate = DIVIDE([Late Orders], [Orders Count])
+Queue = SUM(Orders[review])
+Caught = SUMX(Orders, Orders[late]*Orders[review])
+Precision Rate = DIVIDE([Caught],[Queue])
+Recall Rate = DIVIDE([Caught],[Late Orders])
+Weighted BRL = SUM(Orders[exposure])
+Merchandise BRL = SUM(Orders[value])
+Period Days = SUMX(VALUES(Orders[month]), IF(Orders[month]="2018-06",30,31))
+Uncovered BRL = DIVIDE([Merchandise BRL],[Period Days])*MAX(0,SELECTEDVALUE(Delay[Value],10)-SELECTEDVALUE(Cover[Value],4))*(1-SELECTEDVALUE(Backup[Value],40)/100)
+
+// Create each separately using New table before creating Uncovered BRL
+Delay = GENERATESERIES(0,30,1)
+Cover = GENERATESERIES(0,30,1)
+Backup = GENERATESERIES(0,100,5)

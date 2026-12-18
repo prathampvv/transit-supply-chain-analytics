@@ -1,0 +1,36 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+logs/
+data/processed/
+# Transit local files v1
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+/logs/
+/data/
+/raw/
+/output/
+/phase6_reference/
+/phase7_reference/
+/reference/
+/.github/modernize/.runtime/
+*.joblib
+*.pbix
+.pbi/
+# Original snapshot and generated copy with local file paths
+/Transit.pbix.Report/
+/Transit.pbix.SemanticModel/
+/TransitCSV/
+
+# Temporary installation files
+*.zip
+requirements-transit.txt
+transit_cleanup.py
