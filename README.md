@@ -8,7 +8,7 @@ I used 95,195 cleaned Brazilian e-commerce orders to compare two goals that can 
 
 ![Simulated net benefit for three review policies in August 2018](docs/review.png)
 
-**[Download the interactive dashboard](docs/Transit.html?raw=1)** and open the saved HTML file in a browser. The self-contained snapshot includes an executive overview, route analysis, model comparison, intervention simulator and action plan. It runs without Power BI or a database. The action plan in this snapshot uses the offline template.
+**[Open the interactive dashboard](https://prathampvv.github.io/transit-supply-chain-analytics/Transit.html)**. The self-contained snapshot includes an executive overview, route analysis, model comparison, intervention simulator and action plan. It runs without Power BI or a database. The action plan in this snapshot uses the offline template.
 
 ## What the operations team could do
 
@@ -114,7 +114,7 @@ The updater reads the existing warehouse and regenerates model results, August r
 
 ## About the author
 
-I'm Pratham Verma, a 2025 Computer Science and Engineering graduate from VIT Vellore specialising in Information Security.
+I'm Pratham Verma, a 2025 Computer Science and Engineering graduate from VIT Vellore specialising in Information Security. 
 
 I built Transit as a personal project to explore how an operations team could use delivery predictions to decide which shipments to review first.
 
